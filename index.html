@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="quiz-container" class="quiz-container">  
+
+        <div class="nav"> 
+            <h1>Quiz Challenge</h1>
+          <button id="darkmode" class="dark-btn">dark mode</button>
+        </div>
+
+            <p id="high-score-display" >🏆 High Score: 0</p>
+         
+        <div id="easy"  class="easy">
+            <select  id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium">Meduim</option>
+                <option value="hard">Hard</option>
+            </select>
+
+            <select  id="category">
+                <option value="9">General Knowledge</option>
+                <option value="17">Science</option>
+                <option value="21">Sport</option>
+                <option value="18">Computer</option>
+            </select>
+
+         <button id="start-btn" class="btn1">Start quiz</button>
+        </div>
+
+        <div  id="answers-container" >
+
+            <div id="top-bar" class="score">
+                <p id="question-number">Question 1/15</p>
+                <span id="score-display">Score: 0</span>
+                <span id="timer-display">⏱ Time Left: 15</span>
+            </div>
+
+            <div class="question" id="question"></div>
+            <div class="answers" id="answers"></div>
+
+            <button id="next-btn" class="btn4">Next Question →</button>
+
+        </div>      
+     
+    
+        <div id="result-screen" class="resultbox">
+            <h2>Quiz Finished! 🎉</h2>
+            <p id="finalscore"></p>
+             <button id="restart-btn" class="btn3">Play Again</button>
+        </div>
+    </div>
+    </div>
+
+
+
+<script src="script.js"></script>
+    
+</body>
+</html>

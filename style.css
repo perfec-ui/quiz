@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0 ;
+  padding: 0;
+}
+body{
+ background-color: rgb(156, 153, 153);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+  
+}
+body.dark {
+  background: #0b0a0a;
+}
+
+body.dark .quiz-container{
+  background: rgb(27, 25, 25);
+  color: #fff;
+  
+}
+
+.quiz-container{
+  background:rgb(249, 249, 249);
+  color: black;
+  display:block ;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.nav{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap ;
+}
+
+#high-score-display{
+  padding: 5px;
+  display: flex;
+    color: #1e885e;
+    font-size: 15px;
+}
+
+.score{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.dark-btn{
+  background: rgb(19, 19, 19);
+  border-radius: 5px;
+  color: white;
+  border: none; 
+}
+
+.easy{
+  display: grid;
+  justify-self: center;
+  width: 300px;
+  gap: 10px;
+}
+
+select, button { 
+  padding: 7px;
+  border-radius: 10px;
+  align-items: center;
+ color: rgb(19, 17, 17);
+ background:  white;
+ 
+}
+
+.btn1{
+  background-color: #1e885e;
+  border: none;
+  color: #fff;
+}
+.btn3{
+  background-color:#1e885e;
+  border: none;
+  color: #fff;
+  width: px;
+  margin-top: 15px;
+  display: flex;
+  justify-self: center;
+  align-items: center;
+
+}
+.btn4{
+  background-color:#1e885e;
+  border: none;
+  color: #fff;
+  width: 300px;
+  margin-top: 15px;
+  display: flex;
+  justify-self: center;
+  align-items: center;
+
+
+}
+
+#answers-container{
+  display: none;
+  text-align: center;
+}
+
+h2{
+  margin-bottom: 10px;
+}
+
+.question{
+  
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+.answers{
+  display: grid;
+  gap: 12px;
+
+}
+.answer-btn{
+  
+  
+  text-align: center;
+}
+
+body.dark .answer-btn {
+  background: #464343;
+  color: #fff;
+  
+}
+.answer-btn:hover{
+  border-color:gold ;
+  
+}
+.correct{
+  background: #1e885e !important;
+  color: #fff;
+}
+.wrong{
+  background-color: red !important;
+  color: white;
+}
+
+.resultbox{
+  display: none;
+}
+
+
+
+
+
